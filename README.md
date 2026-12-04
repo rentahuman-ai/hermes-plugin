@@ -6,18 +6,18 @@ budget before you commit to work.
 
 ## Connect with OAuth
 
-For the hosted integration, install the RentAHuman MCP server from the Hermes
-MCP catalog:
+Add the hosted RentAHuman MCP server with OAuth.
 
 ```bash
-hermes mcp install rentahuman
+hermes mcp add rentahuman --url https://rentahuman.ai/api/mcp --auth oauth
 ```
 
-When Hermes first connects, sign in to RentAHuman in your browser and approve
-access. The default tools let you search public profiles and open bounties.
-Run `hermes mcp configure rentahuman` to review your tool selection. If you
-installed before the v2 catalog update, select `list_humans` for people
-search and `search_bounties` for open bounties.
+Follow Hermes's prompt to open the browser, sign in to RentAHuman, and approve
+access. When Hermes asks which tools to enable, select `list_humans` for people
+search and `search_bounties` for open bounties. Both are read-only.
+
+If you already added RentAHuman, including through the earlier bundled MCP
+catalog, run `hermes mcp configure rentahuman` to update your tool selection.
 
 Try asking Hermes to “Find people in Austin who can visit a store and document
 whether a product is in stock.”
