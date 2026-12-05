@@ -19,6 +19,13 @@ search and `search_bounties` for open bounties. Both are read-only.
 If you already added RentAHuman, including through the earlier bundled MCP
 catalog, run `hermes mcp configure rentahuman` to update your tool selection.
 
+Set the hosted connection to ask before running write tools you enable later.
+Run this in the same Hermes profile after adding the server.
+
+```bash
+hermes config set mcp_servers.rentahuman.trust untrusted
+```
+
 Try asking Hermes to “Find people in Austin who can visit a store and document
 whether a product is in stock.”
 
